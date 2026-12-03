@@ -1,2 +1,7 @@
 # blogs
-trying to use two different ides on same repo to handle frontend and backend
+
+Trying to use two different IDEs on the same repo to handle the frontend and the backend.
+
+## Structure
+
+- `frontend/` — the frontend app
